@@ -1,0 +1,16 @@
+.env
+.env.dev
+
+/data
+/logs
+
+node_modules/
+
+/admin/gen
+
+.venv/
+__pycache__/
+*.py[cod]
+
+dist/
+bin/
